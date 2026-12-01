@@ -99,3 +99,19 @@ Stack trace ограничен 100 последними кадрами на ис
 - [Детали Issue](https://docs.sentry.io/api/events/retrieve-an-issue/)
 - [Последнее событие и stack trace](https://docs.sentry.io/api/events/retrieve-an-issue-event/)
 - [Пагинация](https://docs.sentry.io/api/pagination/)
+
+## Для разработчиков
+
+### Запуск из Git
+
+```sh
+git clone https://github.com/Vladislav009/orca-sentry-issues.git
+cd orca-sentry-issues
+orca plugin dev load . --json
+```
+
+Сборка и `npm install` не нужны. Orca загружает исходные файлы TypeScript и TSX напрямую.
+Проверьте запрошенный доступ и выполните команду одобрения, которую покажет Orca, затем откройте панель
+по инструкции в разделе [Подключение](#подключение). В режиме разработки Orca перезагружает плагин при изменении его файлов.
+
+[Проверки](#проверки) · [Описание продукта](PRODUCT.ru.md) · [Правила интерфейса](DESIGN.ru.md)

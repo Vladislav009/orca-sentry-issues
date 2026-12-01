@@ -99,3 +99,19 @@ The following currently documented endpoints are used:
 - [Issue details](https://docs.sentry.io/api/events/retrieve-an-issue/)
 - [Latest event and stack trace](https://docs.sentry.io/api/events/retrieve-an-issue-event/)
 - [Pagination](https://docs.sentry.io/api/pagination/)
+
+## For developers
+
+### Run from Git
+
+```sh
+git clone https://github.com/Vladislav009/orca-sentry-issues.git
+cd orca-sentry-issues
+orca plugin dev load . --json
+```
+
+No build step or `npm install` is required. Orca loads the TypeScript and TSX source files directly.
+Review the requested access and run the approval command displayed by Orca, then open the panel
+as described in [Connection](#connection). In development mode, Orca reloads the plugin when its files change.
+
+[Checks](#checks) · [Product scope](PRODUCT.md) · [UI guidelines](DESIGN.md)
