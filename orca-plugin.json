@@ -3,6 +3,7 @@
   "id": "sentry-issues",
   "name": "Sentry Issues",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Просмотр Sentry Issues: поиск, фильтры и детали в боковой панели Orca.",
   "engines": {
     "orca": ">=1.4.259"
